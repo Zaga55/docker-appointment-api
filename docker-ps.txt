@@ -1,0 +1,2 @@
+CONTAINER ID   IMAGE     COMMAND            CREATED         STATUS         PORTS                                         NAMES
+75c848ec4c0b   kt2-api   "python3 api.py"   3 minutes ago   Up 3 minutes   0.0.0.0:8080->3000/tcp, [::]:8080->3000/tcp   kt2
